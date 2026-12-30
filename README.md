@@ -31,6 +31,3 @@ The Panzo team installed the preview on a OnePlus phone alongside official TikTo
 
 The Panzo patch source is licensed under [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html). This repository contains project documentation. Panzo TikTok is an independent project unaffiliated with TikTok or ByteDance.
 
-## Optional TLS patch
-
-The Panzo TikTok source fork includes an optional patch that weakens TLS protections. Applying the patch increases the risk that app traffic can be intercepted.
